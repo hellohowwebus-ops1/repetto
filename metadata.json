@@ -1,0 +1,6 @@
+{
+  "name": "DARSA IMPEX",
+  "description": "Direct-from-factory Sialkot manufacturer and global exporter of armored motorbike leather, Cordura touring & MX gear, sublimated sports wears, and heavyweight streetwear since 2016.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
